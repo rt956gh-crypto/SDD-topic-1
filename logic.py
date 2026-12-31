@@ -41,7 +41,7 @@ def create_repair_order(
         status=config.INITIAL_STATUS,
         db_path=db_path,
     )
-    return f"已建立報修單 {order_id} 號：{building}{category}（緊急程度：{urgency}）。"
+    return f"已建立報修單 {order_id} 號：{building}{category}（緊急程度：{urgency}）。維修人員將於 24 小時內聯絡。"
 
 
 def query_repair_orders(category: str = "全部", db_path: str = config.DB_PATH):
