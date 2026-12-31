@@ -9,6 +9,7 @@ load_dotenv()
 def build_app() -> gr.Blocks:
     with gr.Blocks(title="AI 宿舍報修系統") as demo:
         gr.Markdown("# AI 宿舍報修系統")
+        gr.Markdown("使用說明：請填寫房號與報修描述，可選擇是否使用 AI 自動分類與緊急程度評估。")
 
         with gr.Tab("新增報修"):
             desc_input = gr.Textbox(label="報修描述", placeholder="例如：A棟三樓走廊的燈不亮了", lines=3)
